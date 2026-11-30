@@ -11,7 +11,7 @@ CineClick es una tienda online especializada en la venta de películas en format
 ## 🚀 Instalación y ejecución
 
 1. Clonar el repositorio:
-   git clone <https://github.com/Lucas9578/e-commerce-peliculas>
+   git clone <https://github.com/Lucas9578/CineClick-eCommerce>
 2. Instalar dependencias:
    npm install
 3. Iniciar el servidor de desarrollo:
