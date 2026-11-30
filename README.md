@@ -1,41 +1,18 @@
 # CineClick
 
-Plataforma de comercio electrónico dedicada a la exploración, búsqueda y compra de películas en formato digital.
+CineClick es una tienda online especializada en la venta de películas en formato digital. Ofrece una plataforma donde los usuarios pueden descubrir, explorar y buscar películas de distintos géneros, consultar información sobre cada título y adquirir sus favoritas de manera sencilla y rápida.
 
-## Tecnologías utilizadas
+## 🛠️ Tecnologías
 
-* **React** – Biblioteca principal para la construcción de la interfaz de usuario.
-* **Vite** – Entorno de desarrollo y empaquetador rápido.
-* **JavaScript (ES6+)** – Lógica de la aplicación.
+- React 19
+- Vite
+- JavaScript
 
-## Instalación y ejecución local
-
-Sigue estos pasos para correr el proyecto en tu computadora:
+## 🚀 Instalación y ejecución
 
 1. Clonar el repositorio:
-
-   ```bash
-   git clone https://github.com/Lucas9578/e-commerce-peliculas
-   ```
-
-2. Entrar a la carpeta del proyecto:
-
-   ```bash
-   cd e-commerce-peliculas
-   ```
-
-3. Instalar las dependencias:
-
-   ```bash
+   git clone <https://github.com/Lucas9578/e-commerce-peliculas>
+2. Instalar dependencias:
    npm install
-   ```
-
-4. Iniciar la aplicación:
-
-   ```bash
+3. Iniciar el servidor de desarrollo:
    npm run dev
-   ```
-
-5. Abrir en el navegador:
-
-Accede a `http://localhost:5173` (o a la dirección local que indique tu terminal).
